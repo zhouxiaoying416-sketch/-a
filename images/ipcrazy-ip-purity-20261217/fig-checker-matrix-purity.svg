@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-labelledby="title desc">
+  <title id="title">两条静态出口的跨站字段对照</title><desc id="desc">两条线路共用 ASN 和路由前缀。IP2Location.io、IP-API、Scamalytics 对二者给出的对应结果一致，字段和分数取各自口径。</desc>
+  <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;fill:#192840}.ink{fill:#19355d}.muted{fill:#54647b}.accent{fill:#075c62}.label{font-size:22px;font-weight:700}.sub{font-size:23px}.large{font-size:34px;font-weight:700}.value{font-size:28px;font-weight:700}.note{font-size:19px}</style>
+  <rect width="1000" height="600" rx="24" fill="#f0f5fa"/>
+    <text x="38" y="58" class="large">同一站内看两条出口，跨站先看字段</text>
+    <text x="38" y="97" class="sub muted">HTTP 实测 · 2026 年 12 月 17 日 · 北京时间</text>
+  <rect x="33" y="126" width="934" height="397" rx="18" fill="#fff" stroke="#d8e3ef"/>
+  <path d="M 34 192 H 966 M 34 302 H 966 M 34 412 H 966 M 405 127 V 522 M 683 127 V 522" stroke="#d8e3ef"/>
+    <text x="58" y="168" class="label">工具与字段</text>
+    <text x="427" y="168" class="label accent">标准静态 A</text>
+    <text x="704" y="168" class="label accent">原生静态 B</text>
+    <text x="58" y="230" class="label">IP2Location.io</text>
+    <text x="58" y="263" class="note muted">Usage Type / Fraud Score</text>
+    <text x="427" y="246" class="value ink">DCH / 3</text>
+    <text x="704" y="246" class="value ink">DCH / 3</text>
+    <text x="58" y="340" class="label">IP-API</text>
+    <text x="58" y="373" class="note muted">Hosting</text>
+    <text x="427" y="356" class="value ink">false</text>
+    <text x="704" y="356" class="value ink">false</text>
+    <text x="58" y="450" class="label">Scamalytics</text>
+    <text x="58" y="483" class="note muted">Server / Fraud Score</text>
+    <text x="427" y="466" class="value ink">Yes / 0</text>
+    <text x="704" y="466" class="value ink">Yes / 0</text>
+    <text x="38" y="564" class="note muted">欺诈分原始刻度分别为 0–99、0–100。两条地址均已脱敏。</text>
+</svg>

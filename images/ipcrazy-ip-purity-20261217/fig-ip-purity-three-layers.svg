@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 558" width="1000" height="558" role="img" aria-labelledby="title desc">
+  <title id="title">同一出口的三层证据</title><desc id="desc">ARIN 注册联系人在美国。RIPEstat 给出 AS55201。地理库把两个出口定位为加拿大多伦多。</desc>
+  <style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;fill:#192840}.ink{fill:#19355d}.muted{fill:#54647b}.accent{fill:#075c62}.label{font-size:22px;font-weight:700}.sub{font-size:23px}.large{font-size:34px;font-weight:700}.value{font-size:28px;font-weight:700}.note{font-size:19px}</style>
+  <rect width="1000" height="558" rx="24" fill="#f0f5fa"/>
+    <text x="38" y="58" class="large">同一个出口，三个字段层级</text>
+    <text x="38" y="97" class="sub muted">两条出口都落在同一个 /24，定位与网络身份分别查询。</text>
+  <rect x="34" y="125" width="932" height="112" rx="17" fill="#fff" stroke="#d8e3ef"/>
+    <text x="59" y="172" class="value accent">注册</text>
+    <text x="59" y="205" class="note muted">ARIN RDAP</text>
+    <path d="M 267 145 V 217" stroke="#d8e3ef"/>
+    <text x="295" y="172" class="value">SkyQuantum Internet Service LLC</text>
+    <text x="295" y="208" class="note muted">注册方联系地址在美国，网段国家字段为空。</text>
+  <rect x="34" y="257" width="932" height="112" rx="17" fill="#fff" stroke="#d8e3ef"/>
+    <text x="59" y="304" class="value accent">路由</text>
+    <text x="59" y="337" class="note muted">RIPEstat / BGP</text>
+    <path d="M 267 277 V 349" stroke="#d8e3ef"/>
+    <text x="295" y="304" class="value">AS55201  ·  同一 /24</text>
+    <text x="295" y="340" class="note muted">起源 ASN 来自公开路由观测。</text>
+  <rect x="34" y="389" width="932" height="112" rx="17" fill="#fff" stroke="#d8e3ef"/>
+    <text x="59" y="436" class="value accent">地理</text>
+    <text x="59" y="469" class="note muted">GeoIP</text>
+    <path d="M 267 409 V 481" stroke="#d8e3ef"/>
+    <text x="295" y="436" class="value">加拿大，多伦多</text>
+    <text x="295" y="472" class="note muted">六个地理查询源在国家与城市字段上同向。</text>
+</svg>
